@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>360 data</title>
+<meta name="claude:search" content="Site 360 data sur les avalanches en montagne. On y explore en 3D les avalanches observées autour de stations de ski, avec leurs pentes, orientations, altitudes et dates. Pages pour comprendre le bulletin d'avalanche, le vent et les pentes, et chiffres par station. Ambiance nuit de montagne, fond sombre et accent orange.">
+<link rel="artifact-thumbnail" href="hero.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="index.html">360 <b>data</b></a><a class="l on" href="index.html">Accueil</a><a class="l" href="carte.html">Carte 3D</a><a class="l" href="comprendre.html">Comprendre</a><a class="l" href="chiffres.html">Chiffres</a><a class="l" href="sources.html">Sources</a></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center;padding:40px 20px 48px}
+.hero img{width:100%;border-radius:16px;display:block;border:1px solid var(--line)}
+.hero p{font-size:18px;color:#cdd7de}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.kf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+.kf div{border-left:3px solid var(--acc);padding:2px 0 2px 12px}
+.kf b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.kf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="wrap hero">
+ <div>
+  <h1>Où partent les avalanches, et pourquoi</h1>
+  <p>341 avalanches réellement observées, placées au mètre près sur le relief en 3D. Pente, orientation, altitude, date, risque du jour : chaque coulée raconte quelque chose sur la montagne.</p>
+  <div class="cta"><a class="btn" href="carte.html">Ouvrir la carte 3D</a><a class="btn g" href="comprendre.html">Comprendre les avalanches</a></div>
+ </div>
+ <a href="carte.html"><img src="hero.jpg" alt="Relief en 3D de Saint-François-Longchamp et Valmorel, pentes colorées de blanc à violet selon leur raideur, avec les points des avalanches observées"></a>
+</div>
+
+<div class="wrap" style="padding-bottom:48px">
+ <div class="kf">
+  <div><b>341</b><span class="mut">avalanches géolocalisées</span></div>
+  <div><b>35°</b><span class="mut">pente médiane au point</span></div>
+  <div><b>1983–2026</b><span class="mut">période couverte</span></div>
+  <div><b>3</b><span class="mut">secteurs : Maurienne-Tarentaise, Val d'Arly-Beaufortain, Vosges</span></div>
+ </div>
+</div>
+
+<style>
+.st h3{margin-top:6px}.st a{text-decoration:none;color:var(--ink)}
+.st .box:hover{border-color:#3b4a59}
+.st .tag{display:inline-block;font-size:13px;color:var(--acc);font-weight:600}
+</style>
+<section><div class="wrap st">
+ <h2>Trois secteurs à explorer</h2>
+ <p class="mut">Choisis un secteur dans le menu de la carte. Chaque point s'ouvre sur sa fiche : date, pente, orientation, déclenchement, lien vers l'observation d'origine.</p>
+ <div class="grid" style="margin-top:18px">
+  <a href="carte.html#sfl"><div class="box"><span class="tag">152 avalanches</span><h3>Saint-François-Longchamp et Valmorel</h3><p class="mut" style="margin:0">Lauzière, col de la Madeleine, Cheval Noir, Mottet. Orientations Est dominantes, départs vers 2200 m.</p></div></a>
+  <a href="carte.html#ed"><div class="box"><span class="tag">163 avalanches</span><h3>Espace Diamant et alentours</h3><p class="mut" style="margin:0">Les Saisies, Val d'Arly, Aravis, Beaufortain, Mont Joly. Versants Nord-Ouest en tête, départs vers 2000 m.</p></div></a>
+  <a href="carte.html#lb"><div class="box"><span class="tag">26 avalanches</span><h3>La Bresse-Hohneck</h3><p class="mut" style="margin:0">Cirques du Hohneck, Falimont, Wormspel. Oui, ça part aussi dans les Vosges, surtout en Nord-Est.</p></div></a>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="grid">
+  <div><h2>Comprendre avant de lire la carte</h2><p class="mut">Le bulletin d'avalanche, le rôle du vent, l'orientation au soleil, l'angle de la pente : les bases expliquées simplement, illustrées par les données du site.</p><a class="btn g" href="comprendre.html">Lire</a></div>
+  <div><h2>Les chiffres par secteur</h2><p class="mut">Quelles pentes, quelles orientations, quels mois. Les tendances qui ressortent de chaque secteur, avec leurs limites.</p><a class="btn g" href="chiffres.html">Voir les chiffres</a></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">360 data est un projet indépendant d'information. Il montre des observations passées et ne remplace ni le bulletin d'estimation du risque d'avalanche du jour, ni l'avis des professionnels sur place. <a href="sources.html">Sources et avertissement</a>.</div></footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources – 360 data</title>
+<meta name="claude:search" content="Page sources et avertissement de 360 data : d'où viennent les observations d'avalanches, le relief et les pentes, comment les chiffres sont calculés, et rappel que le site est informatif et ne sert pas à décider d'une sortie en montagne.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="index.html">360 <b>data</b></a><a class="l" href="index.html">Accueil</a><a class="l" href="carte.html">Carte 3D</a><a class="l" href="comprendre.html">Comprendre</a><a class="l" href="chiffres.html">Chiffres</a><a class="l on" href="sources.html">Sources</a></div></nav>
+<style>
+.warn{background:#2a1408;border:1px solid #6b3215;border-radius:14px;padding:22px;margin:40px 0 10px}
+.warn h2{color:var(--acc)}
+dl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:10px 24px}dt{font-weight:700}dd{margin:0;color:#cdd7de}
+@media(max-width:700px){dl{grid-template-columns:1fr}dd{margin-bottom:10px}}
+</style>
+<div class="wrap">
+ <div class="warn"><h2>Avertissement</h2><p style="margin:0">360 data montre des avalanches passées pour aider à comprendre la montagne. Ce n'est pas un outil de décision. Avant toute sortie hors des pistes balisées et ouvertes : bulletin d'avalanche du jour, conditions locales, matériel DVA-pelle-sonde, et en cas de doute un professionnel.</p></div>
+</div>
+<section><div class="wrap">
+ <h2>D'où viennent les données</h2>
+ <dl>
+  <dt>Avalanches</dt><dd><a href="https://www.data-avalanche.org" target="_blank" rel="noopener">data-avalanche.org</a> : observations déclarées par des pisteurs, secouristes, guides et pratiquants. Position, date, orientation, altitudes, risque du jour et déclenchement sont repris tels que déclarés. Chaque point renvoie à sa fiche d'origine, avec photos et récit.</dd>
+  <dt>Pente et exposition au point</dt><dd>Calculées sur le modèle numérique de terrain IGN RGE ALTI (<a href="https://geoservices.ign.fr" target="_blank" rel="noopener">Géoplateforme IGN</a>), par un plan ajusté sur 40 m × 40 m autour du point déclaré.</dd>
+  <dt>Relief 3D</dt><dd>Alpes : SRTM 1 seconde d'arc (NASA, environ 30 m, affiché à 60–90 m). Vosges : IGN RGE ALTI rééchantillonné à environ 90 m.</dd>
+  <dt>Bulletin d'avalanche</dt><dd><a href="https://meteofrance.com/meteo-montagne" target="_blank" rel="noopener">Météo-France, météo montagne</a>. Échelle européenne du risque : <a href="https://www.avalanches.org" target="_blank" rel="noopener">EAWS</a>.</dd>
+  <dt>Se former</dt><dd><a href="https://www.anena.org" target="_blank" rel="noopener">ANENA</a>, Association nationale pour l'étude de la neige et des avalanches.</dd>
+ </dl>
+</div></section>
+<section><div class="wrap">
+ <h2>Limites connues</h2>
+ <ul>
+  <li>Seules les avalanches déclarées figurent : beaucoup ne sont jamais signalées.</li>
+  <li>Le point déclaré peut être la zone de départ, la cassure ou l'endroit d'observation.</li>
+  <li>Le risque du jour n'est renseigné que pour environ un tiers des avalanches.</li>
+  <li>La taille n'est affichée que quand l'observateur l'a écrite. Rien n'est estimé.</li>
+  <li>Les tracés de pistes et remontées ne sont pas encore affichés.</li>
+ </ul>
+ <p class="small">Données mises à jour le 17 décembre 2026.</p>
+</div></section>
+<footer><div class="wrap">360 data · projet indépendant, sans lien avec un exploitant de domaine skiable.</div></footer>
+</body>
+</html>
