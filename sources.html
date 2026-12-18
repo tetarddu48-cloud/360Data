@@ -24,6 +24,8 @@ dl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:10px 24p
   <dt>Avalanches</dt><dd><a href="https://www.data-avalanche.org" target="_blank" rel="noopener">data-avalanche.org</a> : observations déclarées par des pisteurs, secouristes, guides et pratiquants. Position, date, orientation, altitudes, risque du jour et déclenchement sont repris tels que déclarés. Chaque point renvoie à sa fiche d'origine, avec photos et récit.</dd>
   <dt>Pente et exposition au point</dt><dd>Calculées sur le modèle numérique de terrain IGN RGE ALTI (<a href="https://geoservices.ign.fr" target="_blank" rel="noopener">Géoplateforme IGN</a>), par un plan ajusté sur 40 m × 40 m autour du point déclaré.</dd>
   <dt>Relief 3D</dt><dd>Alpes : SRTM 1 seconde d'arc (NASA, environ 30 m, affiché à 60–90 m). Vosges : IGN RGE ALTI rééchantillonné à environ 90 m.</dd>
+  <dt>Risque du jour</dt><dd>Bulletins d'estimation du risque d'avalanche de Météo-France, archives ouvertes (Licence Ouverte) disponibles au format exploitable de 2017 à 2023 : on retient le bulletin publié la veille pour le massif où se trouve l'avalanche, et le niveau à son altitude de départ. Massif déterminé avec les contours officiels des massifs du Centre d'études de la neige (Météo-France). Pour les autres années, risque indiqué par l'observateur s'il l'a renseigné.</dd>
+  <dt>Remontées mécaniques et noms</dt><dd>IGN BD TOPO (transport par câble en service, d'après le registre STRMTG ; sommets et cols), Licence Ouverte.</dd>
   <dt>Bulletin d'avalanche</dt><dd><a href="https://meteofrance.com/meteo-montagne" target="_blank" rel="noopener">Météo-France, météo montagne</a>. Échelle européenne du risque : <a href="https://www.avalanches.org" target="_blank" rel="noopener">EAWS</a>.</dd>
   <dt>Se former</dt><dd><a href="https://www.anena.org" target="_blank" rel="noopener">ANENA</a>, Association nationale pour l'étude de la neige et des avalanches.</dd>
  </dl>
@@ -33,9 +35,9 @@ dl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:10px 24p
  <ul>
   <li>Seules les avalanches déclarées figurent : beaucoup ne sont jamais signalées.</li>
   <li>Le point déclaré peut être la zone de départ, la cassure ou l'endroit d'observation.</li>
-  <li>Le risque du jour n'est renseigné que pour environ un tiers des avalanches.</li>
+  <li>Le risque du jour manque pour 143 avalanches sur 341 : pas d'archive exploitable avant 2017 ni après 2023, et pas de bulletin Météo-France archivé pour les Vosges.</li><li>Les avalanches marquées « privées » par leurs déclarants sur data-avalanche.org ne sont pas affichées.</li>
   <li>La taille n'est affichée que quand l'observateur l'a écrite. Rien n'est estimé.</li>
-  <li>Les tracés de pistes et remontées ne sont pas encore affichés.</li>
+  <li>Les tracés des pistes ne sont pas encore affichés (seulement les remontées).</li>
  </ul>
  <p class="small">Données mises à jour le 17 décembre 2026.</p>
 </div></section>
