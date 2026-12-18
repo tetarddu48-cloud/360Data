@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="index.html">360 <b>data</b></a><a class="l" href="index.html">Accueil</a><a class="l" href="carte.html">Carte 3D</a><a class="l on" href="comprendre.html">Comprendre</a><a class="l" href="chiffres.html">Chiffres</a><a class="l" href="sources.html">Sources</a></div></nav>
+<nav><div class="wrap"><a class="logo" href="index.html">360 <b>data</b></a><a class="l" href="index.html">Accueil</a><a class="l" href="station.html">Station</a><a class="l" href="carte.html">Avalanches 3D</a><a class="l on" href="comprendre.html">Comprendre</a><a class="l" href="chiffres.html">Chiffres</a><a class="l" href="sources.html">Sources</a></div></nav>
 
 <style>
 .top{padding:44px 20px 30px}
@@ -19,9 +19,10 @@
 @media(max-width:860px){.two{grid-template-columns:1fr}}
 .scale{display:grid;gap:6px;margin-top:10px}
 .scale div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;background:var(--bg2);border-radius:10px;padding:10px 12px}
-.scale b{font-size:24px;text-align:center;border-radius:8px;color:#111;padding:2px 0}
+.scale>div>b{font-size:24px;text-align:center;border-radius:8px;color:#111;padding:2px 0}
 .scale span{font-size:14px}
 ul.k{padding-left:18px;margin:8px 0}ul.k li{margin:5px 0}
+@media(max-width:700px){.top{padding:26px 16px 18px}.top p{font-size:16px}.toc{position:sticky;top:52px;z-index:9;background:var(--bg);margin:0 -16px;padding:8px 16px;border-bottom:1px solid var(--line)}.two{gap:22px}}
 </style>
 <div class="wrap top">
  <h1>Comprendre les avalanches</h1>
@@ -115,5 +116,6 @@ const W=[["Nord-ouest","Sud-est"],["Nord","Sud"],["Sud-ouest","Nord-est"],["Oues
 document.getElementById("wind").innerHTML=W.map(([a,b])=>`<div class="row" style="font-size:15px"><span style="width:44%">Vent de ${a}</span><span style="color:var(--acc)">→</span><span>pentes ${b}</span></div>`).join("");
 }
 </script>
+<nav class="tabbar" aria-label="Navigation"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>Accueil</a><a href="carte.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 20 7-13 4 6 3-4 6 11z"/><path d="m7.5 10 1.5 1 1.5-1"/></svg>Avalanches</a><a class="map" href="station.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><em>Station</em></a><a class="on" aria-current="page" href="comprendre.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>Comprendre</a><a href="chiffres.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>Chiffres</a></nav>
 </body>
 </html>
